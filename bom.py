@@ -1,0 +1,15 @@
+BOM = {
+  "Tuna Belly": {"tuna": 0.20}, "Tuna Tinola": {"tuna": 0.15},
+  "Tuna Kinilaw": {"tuna": 0.15}, "Tuna Sisig": {"tuna": 0.15},
+  "Tuna Pancit": {"tuna": 0.10}, "Tuna Bagaybay": {"tuna": 0.12},
+  "Tuna Dynamite": {"tuna": 0.10}, "Tuna Barbecue": {"tuna": 0.18},
+  "Tuna Garlic": {"tuna": 0.15}, "Tuna Tapa": {"tuna": 0.12},
+  "Tuna Curry": {"tuna": 0.15}, "Tuna Sashimi": {"tuna": 0.12},
+  "Tuna Sweet and Sour": {"tuna": 0.15}, "Tuna Panga Paksiw": {"tuna": 0.35},
+  "Tuna Bicol Express": {"tuna": 0.15}, "Tuna Nuggets": {"tuna": 0.12},
+  "Crispy Salmon Belly": {"tuna": 0.15}, "Tuna Sinigang": {"tuna": 0.18},
+  "Tuna Grilled Salmon Belly": {"tuna": 0.20}, "Tuna Pakbet": {"tuna": 0.10},
+  "Tuna Kebab": {"tuna": 0.15}, "Tuna Panga": {"tuna": 0.30},
+  "Tuna Buntot Paksiw": {"tuna": 0.25}, "Halo Halo": {"tuna": 0.0},
+  "Mango Shake": {"tuna": 0.0}, "Mais Con Yelo": {"tuna": 0.0},
+}
